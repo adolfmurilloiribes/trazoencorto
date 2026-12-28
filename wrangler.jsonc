@@ -1,0 +1,9 @@
+{
+  "name": "trazoencorto-web",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./web", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "trazoencorto.com", "custom_domain": true },
+    { "pattern": "www.trazoencorto.com", "custom_domain": true }
+  ]
+}
